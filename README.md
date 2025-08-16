@@ -9,14 +9,14 @@
 # ESP32 Drone Sound TDoA Network (with Goertzel/Band‑Pass, Gauss‑Newton, Temp/Humidity)
 
 ## Overview
-This project implements a distributed network of ESP32 nodes to detect, timestamp, and locate drone motor sounds using Time‑Difference‑of‑Arrival (TDoA) and GPS‑synchronized timing. Nodes are equipped with I²S microphones, GPS modules with PPS output, optional temperature/humidity sensors, and communicate via ESP‑NOW in a broadcast topology.
+This project implements a distributed network of ESP32 nodes to detect, timestamp, and locate drone motor sounds using Time‑Difference‑of‑Arrival (TDoA) and GPS‑synchronised timing. Nodes are equipped with I²S microphones, GPS modules with PPS output, optional temperature/humidity sensors, and communicate via ESP‑NOW in a broadcast topology.
 
 Roles:
 - **SENSOR** — Detects drone sounds (band‑pass+envelope *or* Goertzel), captures GPS position and PPS‑synced timestamp, broadcasts the event.
 - **COORDINATOR** — Receives events, clusters them, and estimates 2D source position using a **Gauss‑Newton** nonlinear least‑squares TDoA solver (faster and more accurate than coarse grid search).
 
 ## Key Features
-- GPS PPS synchronization for microsecond‑level time alignment.
+- GPS PPS synchronisation for microsecond‑level time alignment.
 - **Two detectors** (choose at compile time):
   - **Band‑pass + envelope** (configurable center/Q) for broadband prop noise.
   - **Goertzel** bins targeting harmonic lines (e.g., 200/400/600/800 Hz). 
