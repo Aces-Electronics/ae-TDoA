@@ -6,7 +6,7 @@
   Ace's Electronics Pty Ltd  
 </h1>
 
-# ESP32 Drone Sound TDoA Network (with Goertzel/Band‑Pass, Gauss‑Newton, Temp/Humidity)
+# ESP32 Drone Sound TDoA Network (with Goertzel/Band‑Pass, Gauss‑Newton, w/Temp/Humidity Correction)
 
 ## Overview
 This project implements a distributed network of ESP32 nodes to detect, timestamp, and locate drone motor sounds using Time‑Difference‑of‑Arrival (TDoA) and GPS‑synchronised timing. Nodes are equipped with I²S microphones, GPS modules with PPS output, optional temperature/humidity sensors, and communicate via ESP‑NOW in a broadcast topology.
